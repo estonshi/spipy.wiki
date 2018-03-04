@@ -1,4 +1,4 @@
-# Spipy Document
+## Document
 
 <center> spipy : Python tools for Single Particle Imaging analysis and reconstruction</center>
 
